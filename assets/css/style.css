@@ -1,0 +1,57 @@
+body {
+  font-family: "Inter", sans-serif;
+}
+
+.btn-primary {
+  background-color: #8EADD5;
+  border: none;
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+.arrow-img {
+  width: 24px; 
+  height: 24px;
+  transition: transform 0.3s ease;
+}
+
+
+.testimonial-card {
+  width: 300px;
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #b0c4de;
+  opacity: 1;
+  margin: 0 5px;
+}
+
+.carousel-indicators .active {
+  background-color: #5d87ff;
+}
+
+.custom-indicators {
+  position: static !important;
+  margin-top: 1.5rem !important;
+  justify-content: center;
+}
+
+
+@media (max-width: 767px) {
+  .arrow-img {
+    transform: rotate(90deg);
+  }
+  .desktop-carousel { display: none !important; }
+  .mobile-carousel { display: block !important; }
+}
+
+@media (min-width: 768px) {
+  .desktop-carousel { display: block !important; }
+  .mobile-carousel { display: none !important; }
+}
+
